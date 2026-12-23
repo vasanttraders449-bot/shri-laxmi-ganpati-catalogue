@@ -39,6 +39,10 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 code {
   background: rgba(122, 28, 28, 0.08);
   color: var(--maroon);
