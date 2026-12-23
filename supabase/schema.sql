@@ -142,8 +142,8 @@ values
   (28, 'A Grade Sortex (Coriander)', 125, 'kg', 'whole-spices', 'Coriander', 'images/28.jpg'),
   (29, 'Sortex Grade Badami (Coriander)', 115, 'kg', 'whole-spices', 'Coriander', 'images/29.jpg'),
   (30, 'Danki Badami (Coriander)', 110, 'kg', 'whole-spices', 'Coriander', 'images/30.jpg'),
-  (31, 'Black Pepper', 530, 'kg', 'whole-spices', 'Black Pepper', null),
-  (32, 'Black Pepper', 470, 'kg', 'whole-spices', 'Black Pepper', null)
+  (31, 'Black Pepper', 530, 'kg', 'whole-spices', 'Black Pepper', 'images/31.jpg'),
+  (32, 'Black Pepper', 470, 'kg', 'whole-spices', 'Black Pepper', 'images/32.jpg')
 on conflict (item_no) do update set
   name = excluded.name,
   price = excluded.price,

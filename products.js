@@ -319,7 +319,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Black Pepper",
-    image: null,
+    image: "images/31.jpg",
   },
   {
     id: 32,
@@ -328,6 +328,6 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Black Pepper",
-    image: null,
+    image: "images/32.jpg",
   },
 ];
