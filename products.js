@@ -180,7 +180,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/16.jpg",
   },
   {
     id: 17,
@@ -189,7 +189,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/17.jpg",
   },
   {
     id: 18,
@@ -198,7 +198,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/18.jpg",
   },
 
   // Turmeric Varieties (19–24)
@@ -209,7 +209,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/19.jpg",
   },
   {
     id: 20,
@@ -218,7 +218,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/20.jpg",
   },
   {
     id: 21,
@@ -227,7 +227,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/21.jpg",
   },
   {
     id: 22,
@@ -236,7 +236,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/22.jpg",
   },
   {
     id: 23,
@@ -245,7 +245,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/23.jpg",
   },
   {
     id: 24,
@@ -254,7 +254,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "turmeric",
     subCategory: "Turmeric",
-    image: null,
+    image: "images/24.jpg",
   },
 
   // Cumin, Coriander & Black Pepper (25–32)
@@ -265,7 +265,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Cumin",
-    image: null,
+    image: "images/25.jpg",
   },
   {
     id: 26,
@@ -274,7 +274,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Cumin",
-    image: null,
+    image: "images/26.jpg",
   },
   {
     id: 27,
@@ -283,7 +283,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Coriander",
-    image: null,
+    image: "images/27.jpg",
   },
   {
     id: 28,
@@ -292,7 +292,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Coriander",
-    image: null,
+    image: "images/28.jpg",
   },
   {
     id: 29,
@@ -301,7 +301,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Coriander",
-    image: null,
+    image: "images/29.jpg",
   },
   {
     id: 30,
@@ -310,7 +310,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "whole-spices",
     subCategory: "Coriander",
-    image: null,
+    image: "images/30.jpg",
   },
   {
     id: 31,

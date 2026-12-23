@@ -4,7 +4,7 @@
 (function () {
   "use strict";
 
-  const LOCAL_STORAGE_KEY = "slgi_catalogue_products_v2";
+  const LOCAL_STORAGE_KEY = "slgi_catalogue_products_v3";
   const cfg = window.SUPABASE_CONFIG || {};
   const isConfigured =
     typeof cfg.url === "string" &&
