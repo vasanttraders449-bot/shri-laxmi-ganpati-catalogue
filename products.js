@@ -45,7 +45,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/01.jpg",
   },
   {
     id: 2,
@@ -54,7 +54,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/02.jpg",
   },
   {
     id: 3,
@@ -63,7 +63,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/03.jpg",
   },
   {
     id: 4,
@@ -72,7 +72,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/04.jpg",
   },
   {
     id: 5,
@@ -81,7 +81,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/05.jpg",
   },
   {
     id: 6,
@@ -90,7 +90,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/06.jpg",
   },
   {
     id: 7,
@@ -99,7 +99,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/07.jpg",
   },
   {
     id: 8,
@@ -108,7 +108,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/08.jpg",
   },
   {
     id: 9,
@@ -117,7 +117,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/09.jpg",
   },
   {
     id: 10,
@@ -126,7 +126,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/10.jpg",
   },
   {
     id: 11,
@@ -135,7 +135,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/11.jpg",
   },
   {
     id: 12,
@@ -144,7 +144,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/12.jpg",
   },
   {
     id: 13,
@@ -153,7 +153,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/13.jpg",
   },
   {
     id: 14,
@@ -162,7 +162,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/14.jpg",
   },
   {
     id: 15,
@@ -171,7 +171,7 @@ const PRODUCTS = [
     unit: "kg",
     category: "red-chilli",
     subCategory: "Red Chilli",
-    image: null,
+    image: "images/15.jpg",
   },
   {
     id: 16,
