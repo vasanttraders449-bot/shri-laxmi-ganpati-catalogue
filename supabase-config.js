@@ -10,7 +10,7 @@
  *    using products.js + browser localStorage for previewing the Admin Panel.
  */
 window.SUPABASE_CONFIG = {
-  url: "",
-  anonKey: "",
+  url: "https://oktokzxyivuliejglaya.supabase.co",
+  anonKey: "sb_publishable_mpRc1YKcwlGNrHRQKLeT-g_vK5cAu4n",
   bucket: "product-images",
 };
