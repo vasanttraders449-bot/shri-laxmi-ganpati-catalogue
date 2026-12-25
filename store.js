@@ -130,6 +130,7 @@
   window.CatalogueStore = {
     isSupabaseActive,
     initError,
+    supabaseUrl: cleanUrl,
     bucketName,
     client,
 
@@ -178,8 +179,35 @@
       if (!isSupabaseActive) {
         return { session: { user: { email: "local-demo@admin" } }, error: null };
       }
-      const { data, error } = await client.auth.signInWithPassword({ email, password });
-      return { session: data ? data.session : null, error };
+      try {
+        const { data, error } = await client.auth.signInWithPassword({ email, password });
+        if (error) {
+          console.error("[CatalogueStore] signIn error:", error);
+          const msg = error.message || "Invalid login credentials.";
+          const isFetchErr = /failed to fetch|load failed|networkerror/i.test(msg);
+          if (isFetchErr) {
+            return {
+              session: null,
+              error: {
+                ...error,
+                message: `${msg} (target: ${cleanUrl}/auth/v1/token — check DNS, internet, VPN/ad-blocker, or refresh cache).`,
+              },
+            };
+          }
+          return { session: null, error };
+        }
+        return { session: data ? data.session : null, error: null };
+      } catch (err) {
+        console.error("[CatalogueStore] signIn exception:", err);
+        const errName = err && err.name ? `${err.name}: ` : "";
+        const errMsg = err && err.message ? err.message : String(err);
+        return {
+          session: null,
+          error: {
+            message: `${errName}${errMsg} (target: ${cleanUrl}/auth/v1/token — check internet, DNS, VPN/ad-blocker, or clear browser cache).`,
+          },
+        };
+      }
     },
 
     async signOut() {

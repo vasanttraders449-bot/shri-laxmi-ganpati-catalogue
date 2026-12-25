@@ -730,6 +730,43 @@ select {
   box-shadow: 0 0 0 3px rgba(122, 28, 28, 0.12);
 }
 
+.password-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrap input {
+  width: 100%;
+  padding-right: 42px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 3px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.password-toggle:hover {
+  color: var(--maroon);
+  background: var(--surface-muted);
+}
+
+.password-toggle:focus-visible {
+  outline: 2px solid var(--maroon);
+  outline-offset: 1px;
+}
+
 .form-row-2 {
   display: grid;
   grid-template-columns: 1fr 1fr;

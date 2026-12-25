@@ -17,6 +17,9 @@
   const loginForm = document.getElementById("loginForm");
   const loginEmail = document.getElementById("loginEmail");
   const loginPassword = document.getElementById("loginPassword");
+  const togglePasswordBtn = document.getElementById("togglePasswordBtn");
+  const eyeIconOpen = document.getElementById("eyeIconOpen");
+  const eyeIconClosed = document.getElementById("eyeIconClosed");
   const loginError = document.getElementById("loginError");
   const loginSubmitBtn = document.getElementById("loginSubmitBtn");
   const localModePanel = document.getElementById("localModePanel");
@@ -520,6 +523,18 @@
   });
 
   // Auth Events
+  if (togglePasswordBtn) {
+    togglePasswordBtn.addEventListener("click", () => {
+      const wasShowing = loginPassword.type === "text";
+      const nowShowing = !wasShowing;
+      loginPassword.type = nowShowing ? "text" : "password";
+      togglePasswordBtn.setAttribute("aria-pressed", String(nowShowing));
+      togglePasswordBtn.setAttribute("aria-label", nowShowing ? "Hide password" : "Show password");
+      if (eyeIconOpen) eyeIconOpen.toggleAttribute("hidden", nowShowing);
+      if (eyeIconClosed) eyeIconClosed.toggleAttribute("hidden", !nowShowing);
+    });
+  }
+
   loginForm.addEventListener("submit", async (e) => {
     e.preventDefault();
     loginError.hidden = true;
