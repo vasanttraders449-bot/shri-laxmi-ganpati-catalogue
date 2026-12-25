@@ -6,15 +6,29 @@
 
   const LOCAL_STORAGE_KEY = "slgi_catalogue_products_v4";
   const cfg = window.SUPABASE_CONFIG || {};
-  const isConfigured =
-    typeof cfg.url === "string" &&
-    cfg.url.trim().startsWith("http") &&
-    typeof cfg.anonKey === "string" &&
-    cfg.anonKey.trim().length > 20;
+  const cleanUrl = typeof cfg.url === "string" ? cfg.url.trim().replace(/\/+$/, "") : "";
+  const cleanKey = typeof cfg.anonKey === "string" ? cfg.anonKey.trim() : "";
+  const isPlaceholderKey = /yahan_|paste_here|your_anon/i.test(cleanKey);
+  const isValidKey =
+    cleanKey.length > 20 &&
+    !isPlaceholderKey &&
+    (cleanKey.startsWith("sb_publishable_") || cleanKey.startsWith("eyJ") || cleanKey.length >= 30);
+  const isConfigured = /^https?:\/\/[^/\s]+/i.test(cleanUrl) && isValidKey;
 
   let client = null;
-  if (isConfigured && window.supabase && typeof window.supabase.createClient === "function") {
-    client = window.supabase.createClient(cfg.url.trim(), cfg.anonKey.trim());
+  let initError = null;
+  if (!isConfigured) {
+    initError = "config-missing";
+  } else if (!window.supabase || typeof window.supabase.createClient !== "function") {
+    initError = "Supabase SDK failed to load from CDN (check internet or ad-blocker).";
+    console.error("[CatalogueStore]", initError);
+  } else {
+    try {
+      client = window.supabase.createClient(cleanUrl, cleanKey);
+    } catch (err) {
+      initError = err && err.message ? err.message : "Failed to initialize Supabase client.";
+      console.error("[CatalogueStore] createClient failed:", err);
+    }
   }
 
   const isSupabaseActive = Boolean(client);
@@ -115,6 +129,7 @@
 
   window.CatalogueStore = {
     isSupabaseActive,
+    initError,
     bucketName,
     client,
 

@@ -38,7 +38,12 @@ create trigger products_set_updated_at
   for each row
   execute function public.set_updated_at();
 
--- 3. Row Level Security (RLS)
+-- 3. Table Grants & Row Level Security (RLS)
+grant usage on schema public to anon, authenticated;
+grant select on public.products to anon, authenticated;
+grant insert, update, delete on public.products to authenticated;
+grant usage, select on sequence public.products_id_seq to authenticated;
+
 alter table public.products enable row level security;
 
 -- Public visitors can read the product catalogue

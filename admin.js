@@ -582,6 +582,12 @@
         showAuthScreen();
       }
     } else {
+      if (store.initError && store.initError !== "config-missing") {
+        const callout = localModePanel.querySelector(".setup-callout");
+        if (callout) {
+          callout.innerHTML = `<strong>Supabase connection issue</strong><p>${escapeHtml(store.initError)}</p>`;
+        }
+      }
       showAuthScreen();
     }
   }
